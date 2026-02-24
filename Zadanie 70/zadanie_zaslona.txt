@@ -1,0 +1,6 @@
+Zadanie 1
+Powierzchnia materialu, ktora zostanie pani Binarnej: 117.705
+Zadanie 2
+Dlugosc tasmy, ktora musi kupic pani Binarna: 126
+Zadanie 3
+Suma dlugosci pasow: 429m

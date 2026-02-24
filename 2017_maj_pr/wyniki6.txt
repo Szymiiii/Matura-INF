@@ -1,0 +1,4 @@
+najjasniejszy pixel: 221, najciemniejszy pixel: 7
+najmniejsza liczba wierszy, ktore nalezy usunac: 149
+Kontrastujacych pixeli: 753
+Najdluzsza seria: 5
